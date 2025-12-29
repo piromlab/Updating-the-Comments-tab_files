@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<!-- saved from url=(0132)blob:https://0p0q71peoibyzfu5012peongciaq83hw57eckq993x3w6kgua0-h842232647.scf.usercontent.goog/05e8ced9-5382-43ff-af2c-177acac5912a -->
+<html lang="th"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ4ZWQ3YTU3YzkyMTgwYzk0YjI2MzE3ZjMzYjY5MWE4MWRlNzYzNTEiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMjU0OTc0OTQ3MjM3Nzk1NTcwNiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiIxMzliZmYwNDU1ZjAt4LiE4Li54LmI4Lih4Li34LitX-C4geC4suC4o-C4reC4seC4m-C5gOC4lOC4leC5geC4l-C5h-C4muC4hOC4p-C4suC4oeC4hOC4tOC4lOC5gOC4q-C5h-C4mV9JbnRlcmFjdGl2ZS5odG1sLTUxNSJ9LCJleHAiOjE3NjU4Njg1MjIsImlhdCI6MTc2NTg2NDkyMiwiYWxnIjoiUlMyNTYifQ.xaKgUfamP6o_CLHvYQ7h02e6LusYUpvBEXALsr1_IGmDxm-6NCtH-aJGQ338tkEAUHLbuxRNWdunXKZoYqmkO4K3D_atIs7mctU0ObmAItMcU9xAoTT4hqdLYhM9sPFY-ESmkibkN8_pw73Ny9zyNB7fAWUFBgiSDTT5jVkqsxvsFIHbj1NXVg7UedKpQAHXYwJ_RXb3sZ27zCA9MS1jfkWvx991XCoCRIRKxAkjVBLvRqBVf1_xYXxxWKoHw1sgGewG3Jj2o0cdlZMsjkTFwMZ8XZFY2L5BRH3szX_wik-LvXul8qghg8d-jwaLf5b6gAgm-UWgxrE7TRBBxNiIkw","139bff0455f0-คู่มือ_การอัปเดตแท็บความคิดเห็น_Interactive.html-515")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>คู่มือการใช้งาน: การอัปเดตแท็บความคิดเห็น (Interactive Guide)</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com/"></script>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" crossorigin="anonymous"></script>
+
+    <!-- Google Fonts for Thai Support -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #F5F5F0; /* Warm neutral background */
+            color: #333333;
+        }
+
+        /* Chart Container Styling Rules (Strictly Enforced) */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px; /* Prevent excessive width */
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+
+        /* Custom Scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #EFEFE5; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C0C0B0; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A0A090; 
+        }
+
+        /* Simulator Styles */
+        .sim-input {
+            transition: all 0.2s;
+        }
+        .sim-input:focus {
+            outline: none;
+            border-color: #D97706; /* Warm Amber */
+            box-shadow: 0 0 0 2px rgba(217, 119, 6, 0.2);
+        }
+        
+        .tab-active {
+            background-color: #FFFFFF;
+            border-bottom: 2px solid #D97706; /* Warm Amber */
+            color: #D97706;
+            font-weight: bold;
+        }
+        .tab-inactive {
+            background-color: #E5E5E5;
+            color: #666;
+        }
+        .tab-inactive:hover {
+            background-color: #F0F0F0;
+        }
+    </style>
+
+    <!-- Chosen Palette: Warm Neutrals with Amber Accents -->
+    <!-- Application Structure Plan: 
+         1. Header: Clear title and purpose.
+         2. Main Grid Layout (Split View):
+            - Left/Top: Interactive Simulator. This mimics the software screen described in the report. Users can interact with fields and tabs.
+            - Right/Bottom: Context & Help. Explains the "Source Report" content related to the active element in the simulator.
+         3. Analysis Section: Visualizes the "Counts" found in the tab labels (e.g., Locations(1)) using a chart to provide quantitative insight into the record structure.
+         4. Help Topics: An interactive list of related tasks from the document.
+         Rationale: This structure separates the "Doing" (Simulation) from the "Learning" (Context), allowing users to practice the task described in the manual while reading the instructions.
+    -->
+    <!-- Visualization & Content Choices:
+         1. Simulator: Recreated HTML form inputs. Goal: Familiarize user with UI. Interaction: Typing, Tab switching.
+         2. Tab Data Chart: Bar chart (Chart.js). Goal: Visualize the data density of the record (Locations: 1, Suppliers: 1, etc.). Justification: Adds a visual summary of the record's status.
+         3. Help List: Interactive list. Goal: Navigation to other topics. Interaction: Hover/Click to see details.
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-6{top:1.5rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-8{margin-bottom:2rem}.ml-1{margin-left:0.25rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mt-1{margin-top:0.25rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-auto{margin-top:auto}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-32{height:8rem}.h-full{height:100%}.max-h-\[400px\]{max-height:400px}.min-h-\[250px\]{min-height:250px}.min-h-screen{min-height:100vh}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.flex-grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-not-allowed{cursor:not-allowed}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.resize-none{resize:none}.list-inside{list-style-position:inside}.list-decimal{list-style-type:decimal}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-4{gap:1rem}.gap-8{gap:2rem}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-b-lg{border-bottom-right-radius:0.5rem;border-bottom-left-radius:0.5rem}.rounded-b-none{border-bottom-right-radius:0px;border-bottom-left-radius:0px}.rounded-t-lg{border-top-left-radius:0.5rem;border-top-right-radius:0.5rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-l-4{border-left-width:4px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228 / var(--tw-border-opacity, 1))}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity, 1))}.border-stone-400{--tw-border-opacity:1;border-color:rgb(168 162 158 / var(--tw-border-opacity, 1))}.border-stone-100{--tw-border-opacity:1;border-color:rgb(245 245 244 / var(--tw-border-opacity, 1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-amber-600{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-green-100{--tw-bg-opacity:1;background-color:rgb(220 252 231 / var(--tw-bg-opacity, 1))}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228 / var(--tw-bg-opacity, 1))}.bg-stone-300{--tw-bg-opacity:1;background-color:rgb(214 211 209 / var(--tw-bg-opacity, 1))}.bg-stone-800{--tw-bg-opacity:1;background-color:rgb(41 37 36 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pb-2{padding-bottom:0.5rem}.pl-4{padding-left:1rem}.pr-2{padding-right:0.5rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-green-700{--tw-text-opacity:1;color:rgb(21 128 61 / var(--tw-text-opacity, 1))}.text-stone-300{--tw-text-opacity:1;color:rgb(214 211 209 / var(--tw-text-opacity, 1))}.text-stone-400{--tw-text-opacity:1;color:rgb(168 162 158 / var(--tw-text-opacity, 1))}.text-stone-500{--tw-text-opacity:1;color:rgb(120 113 108 / var(--tw-text-opacity, 1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78 / var(--tw-text-opacity, 1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60 / var(--tw-text-opacity, 1))}.text-stone-800{--tw-text-opacity:1;color:rgb(41 37 36 / var(--tw-text-opacity, 1))}.text-stone-900{--tw-text-opacity:1;color:rgb(28 25 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-amber-300:hover{--tw-border-opacity:1;border-color:rgb(252 211 77 / var(--tw-border-opacity, 1))}.hover\:bg-amber-700:hover{--tw-bg-opacity:1;background-color:rgb(180 83 9 / var(--tw-bg-opacity, 1))}.hover\:bg-amber-50:hover{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.focus\:border-transparent:focus{border-color:transparent}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-amber-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(245 158 11 / var(--tw-ring-opacity, 1))}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Navigation / Header -->
+    <nav class="bg-white shadow-sm border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-stone-700">📚 คู่มือการใช้งานระบบ: วัสดุ (Materials)</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <span class="text-sm text-stone-500 bg-stone-100 px-3 py-1 rounded-full">เอกสารอ้างอิง: Updating the Comments tab</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 w-full">
+        
+        <!-- Intro Section -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-stone-800 mb-2">การอัปเดตแท็บความคิดเห็น (Update Comments Tab)</h1>
+            <p class="text-lg text-stone-600 max-w-3xl">
+                เรียนรู้วิธีการจัดการบันทึกและข้อความในระบบวัสดุผ่านโปรแกรมจำลองเสมือนจริงด้านล่าง ระบบนี้ช่วยให้คุณสามารถป้อนข้อมูลหรือแก้ไขความคิดเห็นที่มีอยู่ให้เป็นปัจจุบัน
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- LEFT COLUMN: The Interactive Simulator -->
+            <div class="lg:col-span-8 space-y-6">
+                
+                <!-- Section Header -->
+                <div class="flex justify-between items-center border-l-4 border-amber-500 pl-4 bg-white p-2 rounded shadow-sm">
+                    <div>
+                        <h2 class="text-xl font-bold text-stone-800">โปรแกรมจำลองหน้าจอ (Simulator)</h2>
+                        <p class="text-sm text-stone-500">ลองใช้งานหน้าจอเสมือนจริงด้านล่าง</p>
+                    </div>
+                    <div id="save-status" class="hidden px-4 py-2 bg-green-100 text-green-700 rounded-lg text-sm font-semibold transition-all">
+                        ✓ บันทึกข้อมูลสำเร็จ
+                    </div>
+                </div>
+
+                <!-- The Mock UI Container -->
+                <div class="bg-stone-200 p-4 rounded-lg shadow-inner border border-stone-300">
+                    <!-- Upper Form Area -->
+                    <div class="bg-stone-100 p-4 rounded-t-lg border-b border-stone-300 grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <!-- Field 1 -->
+                        <div>
+                            <label class="block text-xs font-bold text-stone-500 uppercase mb-1">บัญชีการเงิน (Finance Account)</label>
+                            <input type="text" value="E62000" readonly="" class="w-full bg-white border border-stone-300 rounded px-2 py-1 text-stone-700 cursor-not-allowed">
+                        </div>
+                        <!-- Field 2 -->
+                        <div>
+                            <label class="block text-xs font-bold text-stone-500 uppercase mb-1">ศูนย์ต้นทุน (Cost Center)</label>
+                            <input type="text" value="&lt;None&gt;" readonly="" class="w-full bg-white border border-stone-300 rounded px-2 py-1 text-stone-700 cursor-not-allowed">
+                        </div>
+                        <!-- Field 3 -->
+                        <div>
+                            <label class="block text-xs font-bold text-stone-500 uppercase mb-1">หมายเหตุ 1 (Remarks 1)</label>
+                            <input type="text" class="w-full bg-white border border-stone-300 rounded px-2 py-1 text-stone-700 sim-input focus:ring-1 focus:ring-amber-500">
+                        </div>
+                        <!-- Dropdown -->
+                        <div>
+                            <label class="block text-xs font-bold text-stone-500 uppercase mb-1">ประเภท (Type)</label>
+                            <select class="w-full bg-white border border-stone-300 rounded px-2 py-1 text-stone-700 sim-input">
+                                <option>TRADE</option>
+                                <option>PURCHASE</option>
+                                <option>OTHERS</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Tabs Navigation -->
+                    <div class="flex overflow-x-auto bg-stone-300 pt-1 px-1 space-x-1 rounded-b-none border-b border-stone-400 select-none">
+                        <button onclick="switchTab(&#39;locations&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">สถานที่ (1)</button>
+                        <button onclick="switchTab(&#39;comments&#39;)" class="tab-btn tab-active px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">ความคิดเห็น</button>
+                        <button onclick="switchTab(&#39;contracts&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">สัญญา</button>
+                        <button onclick="switchTab(&#39;suppliers&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">ซัพพลายเออร์ (1)</button>
+                        <button onclick="switchTab(&#39;documents&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">เอกสาร</button>
+                        <button onclick="switchTab(&#39;discussion&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">การอภิปราย</button>
+                        <button onclick="switchTab(&#39;components&#39;)" class="tab-btn tab-inactive px-4 py-2 text-sm rounded-t-lg transition-colors whitespace-nowrap">ส่วนประกอบ (1)</button>
+                    </div>
+
+                    <!-- Tab Content Area -->
+                    <div class="bg-white p-6 rounded-b-lg min-h-[250px] shadow-sm relative">
+                        
+                        <!-- Content: Comments (Default) -->
+                        <div id="tab-content-comments" class="tab-content block h-full flex flex-col">
+                            <label class="block text-sm font-semibold text-stone-700 mb-2">
+                                ป้อนความคิดเห็นใดๆ ที่เกี่ยวข้องกับวัสดุนี้ที่นี่ (Enter comments relating to this material here):
+                            </label>
+                            <textarea id="comment-box" class="flex-grow w-full border border-stone-300 rounded-lg p-3 text-stone-700 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent resize-none h-32" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+                            
+                            <div class="mt-4 flex justify-end">
+                                <button onclick="simulateSave()" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-2 px-6 rounded shadow transition-transform transform active:scale-95 flex items-center">
+                                    <span class="mr-2">💾</span> บันทึก (Save)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Content: Others (Placeholder) -->
+                        <div id="tab-content-others" class="tab-content hidden h-full flex items-center justify-center text-center">
+                            <div class="text-stone-400">
+                                <div class="text-4xl mb-2">ℹ️</div>
+                                <p class="text-lg font-medium">แท็บนี้ไม่ได้เป็นส่วนหนึ่งของคู่มือปัจจุบัน</p>
+                                <p class="text-sm">โปรดเลือกแท็บ "ความคิดเห็น" เพื่อดำเนินการต่อตามคู่มือ</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Data Visualization Section -->
+                <div class="bg-white rounded-lg shadow-sm border border-stone-200 p-6 mt-6">
+                    <h3 class="text-lg font-bold text-stone-800 mb-4 border-b pb-2">โครงสร้างข้อมูลของรายการวัสดุนี้</h3>
+                    <p class="text-sm text-stone-600 mb-4">
+                        กราฟด้านล่างแสดงจำนวนรายการย่อยที่ระบุไว้ในแต่ละแท็บของหน้าจอนี้ (อ้างอิงจากตัวเลขในวงเล็บที่ปรากฏบนแท็บ) ช่วยให้เห็นภาพรวมความซับซ้อนของข้อมูล
+                    </p>
+                    <div class="w-full">
+                        <div class="chart-container">
+                            <canvas id="tabsChart" width="480" height="240" style="display: block; box-sizing: border-box; height: 300px; width: 600px;"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT COLUMN: Instructions & Context -->
+            <div class="lg:col-span-4 space-y-6">
+                
+                <!-- Instruction Card -->
+                <div class="bg-amber-50 rounded-lg border border-amber-200 p-6 shadow-sm sticky top-6">
+                    <div class="flex items-start mb-4">
+                        <div class="bg-amber-100 p-2 rounded-full mr-3 text-amber-600">
+                            💡
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-stone-800">คำแนะนำ: แท็บความคิดเห็น</h3>
+                            <p class="text-xs text-stone-500 mt-1">จากเอกสารต้นฉบับ</p>
+                        </div>
+                    </div>
+                    
+                    <div class="space-y-4 text-stone-700 text-sm leading-relaxed">
+                        <p>
+                            <strong class="text-stone-900">วัตถุประสงค์:</strong> 
+                            หน้าจอนี้อนุญาตให้คุณป้อนความคิดเห็นใหม่ หรือแก้ไขความคิดเห็นที่มีอยู่ ซึ่งเกี่ยวข้องกับบันทึกวัสดุ (Material Record) นั้นๆ
+                        </p>
+                        <hr class="border-amber-200">
+                        <p>
+                            <strong class="text-stone-900">ขั้นตอนการใช้งาน:</strong>
+                        </p>
+                        <ol class="list-decimal list-inside space-y-2 ml-1">
+                            <li>เลือกแท็บ <strong>"ความคิดเห็น" (Comments)</strong> ที่ด้านล่างของหน้าจอ</li>
+                            <li>พิมพ์ข้อความของคุณลงในช่องว่าง</li>
+                            <li>คลิกปุ่ม <strong>"บันทึก" (Save)</strong> เพื่อยืนยันการทำรายการ</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Help Topics List -->
+                <div class="bg-white rounded-lg border border-stone-200 p-6 shadow-sm">
+                    <h3 class="text-lg font-bold text-stone-800 mb-4 flex items-center">
+                        <span class="mr-2">❓</span> คุณต้องการทำอะไร?
+                    </h3>
+                    <p class="text-sm text-stone-500 mb-4">หัวข้อช่วยเหลืออื่นๆ ที่เกี่ยวข้อง (คลิกเพื่อดูรายละเอียดเบื้องต้น)</p>
+                    
+                    <div class="space-y-2 max-h-[400px] overflow-y-auto pr-2" id="help-list">
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Detail tab\nรายละเอียด: แก้ไขรายละเอียดหลักของรายการวัสดุ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Detail tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Substitutes tab\nรายละเอียด: จัดการรายการวัสดุที่สามารถใช้ทดแทนกันได้&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Substitutes tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: View the Order Level tab\nรายละเอียด: ดูข้อมูลระดับการสั่งซื้อและจุดสั่งซื้อซ้ำ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">View the Order Level tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: View the Contracts tab\nรายละเอียด: ตรวจสอบสัญญาที่เกี่ยวข้องกับรายการนี้&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">View the Contracts tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Components tab\nรายละเอียด: จัดการส่วนประกอบย่อยของวัสดุ (มี 1 รายการ)&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Components tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Documents tab\nรายละเอียด: แนบหรือแก้ไขเอกสารที่เกี่ยวข้อง&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Documents tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: View the Requisitions &amp; PO tab\nรายละเอียด: ดูสถานะใบขอซื้อและใบสั่งซื้อ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">View the Requisitions &amp; PO tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: View the Scheduled Jobs tab\nรายละเอียด: ดูงานซ่อมบำรุงที่กำหนดเวลาไว้&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">View the Scheduled Jobs tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Unit Conversion tab\nรายละเอียด: ตั้งค่าการแปลงหน่วยนับ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Unit Conversion tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Update the Locations tab\nรายละเอียด: จัดการสถานที่จัดเก็บ (มี 1 รายการ)&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Update the Locations tab</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: View details under Transactions\nรายละเอียด: ดูประวัติการเคลื่อนไหวของรายการ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">View details under Transactions</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Learn About Materials Module\nรายละเอียด: เรียนรู้ภาพรวมของระบบจัดการวัสดุ&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Learn About Materials Module</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Use the Material Overview\nรายละเอียด: ใช้งานหน้าจอภาพรวม&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Use the Material Overview</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert(&#39;หัวข้อ: Materials Creation Process\nรายละเอียด: ขั้นตอนการสร้างรายการวัสดุใหม่&#39;)">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">Materials Creation Process</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-800 text-stone-300 py-8 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm">สร้างขึ้นจากเอกสาร: Updating the Comments tab.pdf | รูปแบบ: Interactive SPA Manual</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // --- DATA & STATE ---
+        const helpTopics = [
+            { title: "Update the Detail tab", desc: "แก้ไขรายละเอียดหลักของรายการวัสดุ" },
+            { title: "Update the Substitutes tab", desc: "จัดการรายการวัสดุที่สามารถใช้ทดแทนกันได้" },
+            { title: "View the Order Level tab", desc: "ดูข้อมูลระดับการสั่งซื้อและจุดสั่งซื้อซ้ำ" },
+            { title: "View the Contracts tab", desc: "ตรวจสอบสัญญาที่เกี่ยวข้องกับรายการนี้" },
+            { title: "Update the Components tab", desc: "จัดการส่วนประกอบย่อยของวัสดุ (มี 1 รายการ)" },
+            { title: "Update the Documents tab", desc: "แนบหรือแก้ไขเอกสารที่เกี่ยวข้อง" },
+            { title: "View the Requisitions & PO tab", desc: "ดูสถานะใบขอซื้อและใบสั่งซื้อ" },
+            { title: "View the Scheduled Jobs tab", desc: "ดูงานซ่อมบำรุงที่กำหนดเวลาไว้" },
+            { title: "Update the Unit Conversion tab", desc: "ตั้งค่าการแปลงหน่วยนับ" },
+            { title: "Update the Locations tab", desc: "จัดการสถานที่จัดเก็บ (มี 1 รายการ)" },
+            { title: "View details under Transactions", desc: "ดูประวัติการเคลื่อนไหวของรายการ" },
+            { title: "Learn About Materials Module", desc: "เรียนรู้ภาพรวมของระบบจัดการวัสดุ" },
+            { title: "Use the Material Overview", desc: "ใช้งานหน้าจอภาพรวม" },
+            { title: "Materials Creation Process", desc: "ขั้นตอนการสร้างรายการวัสดุใหม่" }
+        ];
+
+        // --- DOM ELEMENTS ---
+        const helpListContainer = document.getElementById('help-list');
+        const commentBox = document.getElementById('comment-box');
+        const saveStatus = document.getElementById('save-status');
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const contentComments = document.getElementById('tab-content-comments');
+        const contentOthers = document.getElementById('tab-content-others');
+
+        // --- INITIALIZATION ---
+        document.addEventListener('DOMContentLoaded', () => {
+            renderHelpList();
+            initChart();
+        });
+
+        // --- FUNCTIONS ---
+
+        // 1. Render Help List
+        function renderHelpList() {
+            helpListContainer.innerHTML = helpTopics.map(topic => `
+                <div class="group p-3 rounded border border-stone-100 hover:border-amber-300 hover:bg-amber-50 cursor-pointer transition-all" onclick="alert('หัวข้อ: ${topic.title}\\nรายละเอียด: ${topic.desc}')">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-medium text-stone-700 group-hover:text-amber-800">${topic.title}</span>
+                        <span class="text-stone-300 group-hover:text-amber-500">➜</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // 2. Simulator Logic: Switch Tabs
+        function switchTab(tabName) {
+            // Reset styles
+            tabBtns.forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('tab-inactive');
+            });
+
+            // Find clicked button (simple matching based on text content logic or event target recommended, but iterating works for this scale)
+            // For simplicity, I'll rely on the text content mapping or just re-add logic to the button onclick
+            const clickedBtn = Array.from(tabBtns).find(btn => 
+                btn.getAttribute('onclick').includes(tabName)
+            );
+            
+            if(clickedBtn) {
+                clickedBtn.classList.remove('tab-inactive');
+                clickedBtn.classList.add('tab-active');
+            }
+
+            // Show Content
+            if (tabName === 'comments') {
+                contentComments.classList.remove('hidden');
+                contentOthers.classList.add('hidden');
+            } else {
+                contentComments.classList.add('hidden');
+                contentOthers.classList.remove('hidden');
+            }
+        }
+
+        // 3. Simulator Logic: Save
+        function simulateSave() {
+            const text = commentBox.value.trim();
+            
+            // Show loading or processing state
+            const originalText = document.querySelector('button[onclick="simulateSave()"]').innerHTML;
+            document.querySelector('button[onclick="simulateSave()"]').innerHTML = '⏳ กำลังบันทึก...';
+            
+            setTimeout(() => {
+                // Restore button
+                document.querySelector('button[onclick="simulateSave()"]').innerHTML = originalText;
+                
+                // Show success message
+                saveStatus.classList.remove('hidden');
+                
+                // Hide success message after 3 seconds
+                setTimeout(() => {
+                    saveStatus.classList.add('hidden');
+                }, 3000);
+
+            }, 800);
+        }
+
+        // 4. Chart Logic
+        function initChart() {
+            const ctx = document.getElementById('tabsChart').getContext('2d');
+            
+            // Data extracted from the UI snapshot in the report:
+            // Locations (1), Suppliers (1), Components (1)
+            // Others imply 0 or unknown, but we will chart the visible counts.
+            
+            const data = {
+                labels: ['Locations', 'Suppliers', 'Components', 'Comments', 'Contracts'],
+                datasets: [{
+                    label: 'จำนวนรายการ (Items Count)',
+                    data: [1, 1, 1, 0, 0], // Comments/Contracts don't have (x) numbers in the screenshot
+                    backgroundColor: [
+                        'rgba(120, 113, 108, 0.2)', // Stone 500
+                        'rgba(120, 113, 108, 0.2)',
+                        'rgba(120, 113, 108, 0.2)',
+                        'rgba(217, 119, 6, 0.8)',   // Amber 600 (Main Focus)
+                        'rgba(120, 113, 108, 0.2)'
+                    ],
+                    borderColor: [
+                        'rgba(120, 113, 108, 1)',
+                        'rgba(120, 113, 108, 1)',
+                        'rgba(120, 113, 108, 1)',
+                        'rgba(217, 119, 6, 1)',
+                        'rgba(120, 113, 108, 1)'
+                    ],
+                    borderWidth: 1
+                }]
+            };
+
+            const config = {
+                type: 'bar',
+                data: data,
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                stepSize: 1
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    if (context.label === 'Comments') {
+                                        return 'รายการปัจจุบัน (Current Focus)';
+                                    }
+                                    return `มี ${context.raw} รายการย่อย`;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            new Chart(ctx, config);
+        }
+    </script>
+
+</body></html>
